@@ -1,0 +1,12 @@
+{
+  "name": "pagina-pyc",
+  "version": "1.0.0",
+  "description": "Visualizador de Pagina Web P&C Consulting Group",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
