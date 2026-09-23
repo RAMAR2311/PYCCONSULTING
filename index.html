@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
 <title>P&C Consulting Group SAS | Consultoría Contable y Financiera para Empresas</title>
 <meta name="description" content="Firma de consultoría contable, tributaria y financiera para empresas en Colombia. Acompañamiento estratégico para PyMEs, startups y grupos empresariales." />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate icon" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300,0;9..144,400,0;9..144,500,0;9..144,600,30;9..144,700,30&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -1648,7 +1650,509 @@ footer{
   transform-origin: center top;
 }
 .reveal.in{ transform: translateY(0) rotateX(0deg); }
+
+/* =========================================================
+   AUTHENTIC P&C BRAND PALETTE · PROFUNDIDAD, LUZ Y RELIEVE
+   (Sin colores planos: sombras multicapa, brillos dorados,
+    relieve metálico y sutiles acentos esmeralda de crecimiento)
+   ========================================================= */
+
+:root {
+  /* Fondo rico con profundidad de luz natural */
+  --bg: radial-gradient(circle 800px at 50% -10%, #fffdfa 0%, #faf6ee 45%, #f2ede2 100%);
+  --bg-soft: #fcf9f2;
+  --bg-card: #f9f5ed;
+  
+  /* Tonos dorados auténticos y multicapa */
+  --gold-0: #fff8e8;
+  --gold-1: #e9cca0;
+  --gold-2: #c9a96a;
+  --gold-3: #a3824c;
+  --gold-dark: #6e542b;
+  --gold-glow: rgba(201, 169, 106, 0.45);
+  --gold-grad: linear-gradient(135deg, #fcedc7 0%, #d8b776 35%, #b59253 70%, #f3dba3 100%);
+  --gold-shine: linear-gradient(135deg, #fffbf0 0%, #fcedc7 25%, #d4b270 50%, #9e7b3e 75%, #fcedc7 100%);
+  --gold-border: linear-gradient(135deg, rgba(252,237,199,0.9) 0%, rgba(201,169,106,0.6) 50%, rgba(168,137,90,0.3) 100%);
+
+  /* Metal profundo / Charcoal elegante */
+  --charcoal-dark: #0a0a0a;
+  --charcoal-card: #151515;
+  --charcoal-border: rgba(201, 169, 106, 0.25);
+
+  /* Acento esmeralda de crecimiento financiero (del punto original #00a86b) */
+  --emerald-growth: #00a86b;
+  --emerald-grad: linear-gradient(135deg, #10b981 0%, #00a86b 50%, #047857 100%);
+}
+
+/* 1. TOP STRIP CON FILETE DE ORO CELESTIAL */
+.top-strip {
+  background: linear-gradient(90deg, #0a0a0a 0%, #161616 50%, #0c0c0c 100%);
+  border-bottom: 2px solid;
+  border-image: var(--gold-shine) 1;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+.top-strip a {
+  color: #dfcfab;
+  transition: color .25s, text-shadow .25s;
+}
+.top-strip a:hover {
+  color: #fff2d1;
+  text-shadow: 0 0 10px rgba(233, 204, 160, 0.6);
+}
+
+/* 2. LOGO Y NAVEGACIÓN CON PROFUNDIDAD */
+.nav-wrap {
+  background: rgba(254, 252, 248, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(201, 169, 106, 0.28);
+  box-shadow: 0 10px 30px -10px rgba(168, 137, 90, 0.12);
+}
+.logo-mark {
+  background: linear-gradient(145deg, #1f1f1f 0%, #0a0a0a 100%);
+  border: 1.5px solid rgba(217, 189, 126, 0.7);
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.35),
+    0 0 12px rgba(201, 169, 106, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+.logo-text .brand {
+  background: linear-gradient(90deg, #111111 0%, #3a3224 50%, #111111 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+.logo-text .sub {
+  color: var(--gold-3);
+  font-weight: 700;
+  letter-spacing: 0.38em;
+}
+.nav-link {
+  transition: all .25s ease;
+}
+.nav-link:hover {
+  color: var(--gold-3);
+  text-shadow: 0 0 12px rgba(201, 169, 106, 0.3);
+}
+
+/* 3. HERO: LUZ Y SOMBRA TRIDIMENSIONAL (NADA PLANO) */
+.hero {
+  background:
+    radial-gradient(ellipse 65% 55% at 50% 0%, rgba(245, 230, 192, 0.45) 0%, transparent 70%),
+    radial-gradient(circle 500px at 90% 45%, rgba(201, 169, 106, 0.15) 0%, transparent 60%),
+    radial-gradient(circle 400px at 10% 75%, rgba(0, 168, 107, 0.07) 0%, transparent 60%),
+    linear-gradient(180deg, #fdfaf3 0%, #f7f1e4 50%, #f0e8d5 100%);
+}
+.hero-eyebrow {
+  border: 1px solid rgba(201, 169, 106, 0.5);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9) 0%, rgba(252, 237, 199, 0.45) 100%);
+  color: #5a4524;
+  font-weight: 700;
+  box-shadow: 0 6px 20px -4px rgba(201, 169, 106, 0.25), inset 0 1px 1px #fff;
+}
+.hero-eyebrow .dot {
+  background: var(--emerald-grad);
+  box-shadow: 0 0 0 4px rgba(0, 168, 107, 0.2), 0 0 10px rgba(0, 168, 107, 0.5);
+}
+.hero h1 {
+  text-shadow: 0 2px 20px rgba(0,0,0,0.04);
+}
+.hero h1 em {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+  filter: drop-shadow(0 2px 8px rgba(201, 169, 106, 0.25));
+}
+.hero p.lead {
+  color: #4b453a;
+  text-shadow: 0 1px 2px rgba(255,255,255,0.8);
+}
+
+/* Botones con relieve y brillo */
+.btn-primary {
+  background: linear-gradient(135deg, #1c1813 0%, #0d0a07 100%);
+  color: #fff9ea;
+  border: 1px solid rgba(217, 189, 126, 0.4);
+  box-shadow:
+    0 10px 25px -5px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(201, 169, 106, 0.3) inset,
+    0 2px 0 rgba(255, 255, 255, 0.15) inset;
+}
+.btn-primary:hover {
+  background: var(--gold-shine);
+  color: #120e07;
+  border-color: #fcedc7;
+  box-shadow:
+    0 14px 34px -8px rgba(184, 151, 95, 0.65),
+    0 0 20px rgba(217, 189, 126, 0.4);
+}
+.btn-ghost {
+  border: 1.5px solid var(--gold-2);
+  color: #44341b;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 14px -3px rgba(201, 169, 106, 0.18);
+}
+.btn-ghost:hover {
+  background: var(--gold-shine);
+  color: #120e07;
+  border-color: #d8b776;
+  box-shadow: 0 8px 24px -5px rgba(201, 169, 106, 0.4);
+}
+
+/* Stage del logo con marco dorado tallado y luz interna */
+.hero-stage {
+  border: 2px solid rgba(217, 189, 126, 0.65);
+  background:
+    radial-gradient(circle at 50% 30%, rgba(201, 169, 106, 0.22) 0%, transparent 60%),
+    radial-gradient(circle at 50% 40%, #1f1d19 0%, #0c0a08 80%);
+  box-shadow:
+    0 45px 100px -30px rgba(0, 0, 0, 0.6),
+    0 0 40px rgba(201, 169, 106, 0.25),
+    inset 0 0 70px rgba(0, 0, 0, 0.7);
+}
+.hero-badge {
+  background: linear-gradient(135deg, #ffffff 0%, #fdf8ee 100%);
+  border: 1.5px solid var(--gold-2);
+  box-shadow:
+    0 18px 40px -10px rgba(110, 84, 43, 0.28),
+    0 0 15px rgba(201, 169, 106, 0.25);
+}
+.hero-badge .num {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 4. MARQUEE / BARRA DE CONFIANZA */
+.trust {
+  background: linear-gradient(90deg, #f7f1e3 0%, #fffdf8 50%, #f7f1e3 100%);
+  border-top: 1px solid rgba(201, 169, 106, 0.35);
+  border-bottom: 1px solid rgba(201, 169, 106, 0.35);
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.03);
+}
+.marquee span {
+  color: #383021;
+  text-shadow: 0 1px 0 #fff;
+}
+.marquee span::before {
+  color: var(--gold-2);
+  text-shadow: 0 0 6px rgba(201, 169, 106, 0.5);
+}
+
+/* 5. TARJETAS DE SERVICIOS CON VOLUMEN Y BORDES DORADOS */
+.servicios {
+  background:
+    radial-gradient(circle 600px at 15% 20%, rgba(201, 169, 106, 0.12), transparent 60%),
+    radial-gradient(circle 600px at 85% 80%, rgba(217, 189, 126, 0.10), transparent 60%),
+    var(--bg);
+}
+.servicios-grid {
+  gap: 16px;
+  background: transparent;
+  border: none;
+}
+.svc-card {
+  background: linear-gradient(165deg, #ffffff 0%, #fefcf7 100%);
+  border: 1.5px solid rgba(201, 169, 106, 0.28);
+  border-radius: 6px;
+  box-shadow:
+    0 10px 30px -10px rgba(110, 84, 43, 0.10),
+    0 1px 2px rgba(0, 0, 0, 0.04);
+  position: relative;
+  overflow: hidden;
+  transition: all .35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.svc-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--gold-grad);
+  opacity: 0.6;
+  transition: opacity .35s;
+}
+.svc-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--gold-2);
+  box-shadow:
+    0 24px 50px -15px rgba(168, 137, 90, 0.28),
+    0 0 25px rgba(201, 169, 106, 0.18);
+  background: #ffffff;
+}
+.svc-card:hover::before {
+  opacity: 1;
+  height: 4px;
+}
+.svc-num {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+.svc-icon {
+  background: linear-gradient(145deg, #fffdf8 0%, #f5ecd6 100%);
+  border: 1.5px solid var(--gold-2);
+  box-shadow:
+    0 6px 14px -3px rgba(168, 137, 90, 0.25),
+    inset 0 1px 1px #fff;
+}
+.svc-icon svg {
+  stroke: var(--gold-dark);
+}
+.svc-card:hover .svc-icon {
+  background: var(--gold-shine);
+  border-color: #fcedc7;
+  box-shadow: 0 8px 20px -4px rgba(201, 169, 106, 0.5);
+}
+.svc-card:hover .svc-icon svg {
+  stroke: #181208;
+}
+.svc-card ul li::before {
+  background: var(--gold-2);
+  box-shadow: 0 0 6px rgba(201, 169, 106, 0.5);
+}
+.svc-link {
+  color: var(--gold-dark);
+}
+.svc-card:hover .svc-link {
+  color: #1a1208;
+  text-shadow: 0 0 8px rgba(201, 169, 106, 0.4);
+}
+
+/* 6. SOLUCIONES: OSCURO METALIZADO CON DEGRADADOS DE ORO Y COBRE */
+.soluciones {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(201, 169, 106, 0.16) 0%, transparent 65%),
+    radial-gradient(circle 450px at 90% 70%, rgba(168, 137, 90, 0.12) 0%, transparent 60%),
+    radial-gradient(circle 450px at 10% 40%, rgba(14, 14, 14, 0.8) 0%, transparent 60%),
+    #0c0b0a;
+  border-top: 1px solid rgba(201, 169, 106, 0.25);
+  border-bottom: 1px solid rgba(201, 169, 106, 0.25);
+}
+.sol-card {
+  background: linear-gradient(160deg, #1c1a16 0%, #100f0c 100%);
+  border: 1.5px solid rgba(201, 169, 106, 0.22);
+  border-radius: 6px;
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.6);
+  position: relative;
+  transition: all .35s ease;
+}
+.sol-card:hover {
+  border-color: var(--gold-2);
+  transform: translateY(-6px);
+  box-shadow:
+    0 24px 60px -20px rgba(0, 0, 0, 0.7),
+    0 0 30px rgba(201, 169, 106, 0.25);
+}
+.sol-icon {
+  background: linear-gradient(145deg, #26221c 0%, #15130f 100%);
+  border: 1.5px solid rgba(201, 169, 106, 0.45);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+.sol-icon svg {
+  stroke: #fcedc7;
+}
+.sol-card:hover .sol-icon {
+  background: var(--gold-shine);
+  border-color: #fff;
+  box-shadow: 0 0 20px rgba(201, 169, 106, 0.5);
+}
+.sol-card:hover .sol-icon svg {
+  stroke: #120e07;
+}
+.sol-tags span {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(201, 169, 106, 0.25);
+  color: #dfcfab;
+}
+.sol-card:hover .sol-tags span {
+  border-color: var(--gold-2);
+  color: #fff;
+  background: rgba(201, 169, 106, 0.15);
+}
+
+/* 7. SECCIÓN "POR QUÉ" */
+.porque {
+  background:
+    radial-gradient(circle 500px at 85% 15%, rgba(201, 169, 106, 0.14), transparent 60%),
+    linear-gradient(135deg, #fdfbf7 0%, #f4ece0 100%);
+}
+.porque-image {
+  background: linear-gradient(145deg, #181511 0%, #080705 100%);
+  border: 2px solid rgba(201, 169, 106, 0.45);
+  box-shadow:
+    0 30px 70px -25px rgba(0, 0, 0, 0.55),
+    0 0 35px rgba(201, 169, 106, 0.18);
+}
+.porque-num {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+.porque-item:hover {
+  border-top-color: var(--gold-2);
+}
+.porque-item:hover h4 {
+  color: var(--gold-dark);
+}
+
+/* 8. BARRA DE ESTADÍSTICAS: ORO NOBLE SOBRE CHARCOAL */
+.stats-bar {
+  background:
+    radial-gradient(ellipse 60% 80% at 50% 50%, rgba(201, 169, 106, 0.18), transparent 70%),
+    linear-gradient(90deg, #110f0c 0%, #1a1712 50%, #110f0c 100%);
+  border-top: 1.5px solid rgba(201, 169, 106, 0.35);
+  border-bottom: 1.5px solid rgba(201, 169, 106, 0.35);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+.stat-box .num {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(201, 169, 106, 0.3));
+}
+
+/* 9. CASOS DE ÉXITO */
+.caso-card {
+  background: linear-gradient(165deg, #ffffff 0%, #fcf8ee 100%);
+  border: 1.5px solid rgba(201, 169, 106, 0.3);
+  box-shadow: 0 12px 35px -12px rgba(110, 84, 43, 0.12);
+  border-radius: 6px;
+}
+.caso-card:hover {
+  border-color: var(--gold-2);
+  transform: translateY(-6px);
+  box-shadow:
+    0 24px 60px -18px rgba(168, 137, 90, 0.32),
+    0 0 25px rgba(201, 169, 106, 0.2);
+}
+.caso-avatar {
+  background: var(--gold-shine);
+  color: #120e07;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(168, 137, 90, 0.3);
+}
+.caso-metric .v {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 10. PASOS DEL PROCESO */
+.paso-num {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+.paso-line {
+  background: linear-gradient(90deg, var(--gold-2), rgba(201,169,106,0.2));
+}
+.paso-line::after {
+  background: var(--gold-2);
+  box-shadow: 0 0 10px var(--gold-2);
+}
+
+/* 11. FAQ ACCORDION */
+.faq-item.open .faq-q {
+  color: var(--gold-dark);
+}
+.faq-item.open .faq-q .icon {
+  background: var(--gold-shine);
+  border-color: #fcedc7;
+  box-shadow: 0 0 15px rgba(201, 169, 106, 0.4);
+}
+.faq-item.open .faq-q .icon::before,
+.faq-item.open .faq-q .icon::after {
+  background: #120e07;
+}
+
+/* 12. CTA FINAL CON FONDO OBSIDIANA Y REFLEJOS DORADOS */
+.cta-card {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(201, 169, 106, 0.22), transparent 50%),
+    radial-gradient(circle at 20% 80%, rgba(168, 137, 90, 0.16), transparent 50%),
+    linear-gradient(135deg, #171410 0%, #0a0907 100%);
+  border: 1.5px solid rgba(201, 169, 106, 0.4);
+  box-shadow:
+    0 40px 90px -30px rgba(0, 0, 0, 0.7),
+    0 0 35px rgba(201, 169, 106, 0.18);
+}
+.cta-card .section-tag {
+  color: var(--gold-1);
+}
+.cta-card h2 em {
+  background: var(--gold-shine);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.cta-card .btn-light {
+  background: var(--gold-shine);
+  color: #120e07;
+  font-weight: 700;
+  border: 1px solid #fcedc7;
+  box-shadow:
+    0 12px 30px -6px rgba(184, 151, 95, 0.65),
+    0 0 20px rgba(201, 169, 106, 0.4);
+}
+.cta-card .btn-light:hover {
+  background: #ffffff;
+  color: #000;
+  box-shadow: 0 14px 36px -5px rgba(255, 255, 255, 0.6);
+}
+.cta-card .btn-ghost {
+  border: 1.5px solid var(--gold-2);
+  color: #fcedc7;
+}
+.cta-card .btn-ghost:hover {
+  background: rgba(201, 169, 106, 0.18);
+  border-color: #fcedc7;
+  color: #fff;
+}
+.cta-checks span::before {
+  background: var(--gold-grad);
+  box-shadow: 0 0 8px rgba(201, 169, 106, 0.4);
+}
+
+/* 13. FOOTER */
+footer {
+  background: linear-gradient(180deg, #f7f1e3 0%, #eae0cd 100%);
+  border-top: 2px solid;
+  border-image: var(--gold-shine) 1;
+  box-shadow: inset 0 2px 15px rgba(0,0,0,0.03);
+}
+.foot-col h5::after {
+  background: var(--gold-grad);
+  box-shadow: 0 0 8px rgba(201, 169, 106, 0.35);
+}
+.foot-social a:hover {
+  background: var(--gold-shine);
+  border-color: var(--gold-2);
+  color: #120e07;
+  box-shadow: 0 6px 16px rgba(201, 169, 106, 0.35);
+}
+
+/* 14. BOTÓN WHATSAPP CON ARO DE LUZ */
+.wa-float {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  box-shadow:
+    0 12px 28px -5px rgba(37, 211, 102, 0.55),
+    0 0 0 2px rgba(255, 255, 255, 0.3) inset;
+}
 </style>
+
 </head>
 <body>
 
