@@ -1,0 +1,54 @@
+:root {
+  /* Fondo rico con profundidad de luz natural */
+  --bg: radial-gradient(circle 800px at 50% -10%, #fffdfa 0%, #faf6ee 45%, #f2ede2 100%);
+  --bg-soft: #fcf9f2;
+  --bg-elev: #f4f4f4;
+  --bg-card: #f9f5ed;
+  --bg-dark: #0e0e0e;
+  --bg-dark-soft: #1a1a1a;
+
+  /* Líneas y tintas */
+  --line: #e3e3e3;
+  --line-soft: #ededed;
+  --line-strong: #bababa;
+  --ink-1: #0a0a0a;
+  --ink-2: #2a2a2a;
+  --ink-3: #4a4a4a;
+  --ink-4: #6a6a6a;
+  --ink-5: #8a8a8a;
+  --ink-6: #b0b0b0;
+  --text: #1a1a1a;
+  --text-dim: #555555;
+  --text-mute: #8a8a8a;
+
+  /* Metales */
+  --metal: linear-gradient(180deg, #2a2a2a 0%, #4a4a4a 50%, #0a0a0a 100%);
+  --metal-light: linear-gradient(180deg, #f4f4f4 0%, #d8d8d8 50%, #b8b8b8 100%);
+
+  /* Tonos dorados auténticos y multicapa */
+  --gold-0: #fff8e8;
+  --gold-1: #e9cca0;
+  --gold-2: #c9a96a;
+  --gold-3: #a3824c;
+  --gold-dark: #6e542b;
+  --gold-soft: #f0e4c8;
+  --gold-glow: rgba(201, 169, 106, 0.45);
+  --gold-grad: linear-gradient(135deg, #fcedc7 0%, #d8b776 35%, #b59253 70%, #f3dba3 100%);
+  --gold-shine: linear-gradient(135deg, #fffbf0 0%, #fcedc7 25%, #d4b270 50%, #9e7b3e 75%, #fcedc7 100%);
+  --gold-border: linear-gradient(135deg, rgba(252, 237, 199, 0.9) 0%, rgba(201, 169, 106, 0.6) 50%, rgba(168, 137, 90, 0.3) 100%);
+
+  /* Metal profundo / Charcoal elegante */
+  --charcoal-dark: #0a0a0a;
+  --charcoal-card: #151515;
+  --charcoal-border: rgba(201, 169, 106, 0.25);
+
+  /* Acento esmeralda de crecimiento financiero */
+  --emerald-growth: #00a86b;
+  --emerald-grad: linear-gradient(135deg, #10b981 0%, #00a86b 50%, #047857 100%);
+
+  /* Tipografía y layout */
+  --display: 'Fraunces', 'Times New Roman', serif;
+  --sans: 'Manrope', system-ui, sans-serif;
+  --radius: 4px;
+  --max-w: 1280px;
+}
